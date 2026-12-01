@@ -25,4 +25,4 @@ Ten projekt zawiera **przewodnik HTML (`index.html`)**, który krok po kroku pok
 
 ----------------
 yjtyu ktyukt7 k ty7k t7kt7k t6i7k 6 ik6 7k 67k 67k 6ik 68k 67
-ui 68kl y8l 78ol 78ol 78ol 78
+ui 68kl y8l 78ol 78ol 78ol 78 67k 67k 67k 67k 6k 6k 6k67k 67k 6
