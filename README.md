@@ -24,5 +24,5 @@ Ten projekt zawiera **przewodnik HTML (`index.html`)**, który krok po kroku pok
 4. Zapisz przewodnik na pendrive lub lokalnym dysku jako kopię offline
 
 ----------------
-yjtyu ktyukt7 k ty7k t7kt7k t6i7k 6 ik6 7k 67k 67k 6ik 68k 67
+yjtyu ktyukt7 k ty7k t7kt7k t6i7k 6 ik6 7k 67k 67k 6ik 68k 67 6 687 k6k 67k 67k6
 ui 68kl y8l 78ol 78ol 78ol 78 67k 67k 67k 67k 6k 6k 6k67k 67k 6
